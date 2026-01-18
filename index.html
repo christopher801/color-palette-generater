@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ht">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jeneratè Koulè Palèt</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <h1>🎨 Jeneratè Koulè Palèt</h1>
+            <p class="subtitle">Kreye palèt koulè bèl ak inik</p>
+        </header>
+
+        <!-- Controls -->
+        <div class="controls">
+            <button class="btn btn-generate" id="generateBtn">
+                ✨ Jenere Nouvo Palèt
+            </button>
+            <button class="btn btn-save" id="saveBtn">
+                💾 Sove Palèt
+            </button>
+            <div class="space-key">
+                Peze <kbd>SPACE</kbd> pou jenere
+            </div>
+        </div>
+
+        <!-- Palette Display -->
+        <div class="palette" id="palette"></div>
+
+        <!-- Color Info Panel -->
+        <div class="info-panel" id="infoPanel">
+            <div class="info-content">
+                <h3>Klike sou yon koulè pou plis detay</h3>
+            </div>
+        </div>
+
+        <!-- Saved Palettes -->
+        <div class="saved-section">
+            <div class="saved-header">
+                <h2>📚 Palèt Sove (Max 10)</h2>
+                <button class="btn btn-clear" id="clearSavedBtn">
+                    🗑️ Efase Tout
+                </button>
+            </div>
+            <div class="saved-palettes" id="savedPalettes">
+                <p class="no-saved">Pa gen palèt sove ankò</p>
+            </div>
+        </div>
+
+        <!-- Color Harmony Info -->
+        <div class="harmony-info">
+            <h3>🎯 Tip: Tip Armoni Koulè</h3>
+            <div class="harmony-grid">
+                <div class="harmony-card">
+                    <strong>Complementary:</strong> 2 koulè opoze sou roue koulè
+                </div>
+                <div class="harmony-card">
+                    <strong>Analogous:</strong> Koulè ki toupre sou roue
+                </div>
+                <div class="harmony-card">
+                    <strong>Triadic:</strong> 3 koulè ekidistan
+                </div>
+                <div class="harmony-card">
+                    <strong>Monochromatic:</strong> Varyasyon menm koulè
+                </div>
+            </div>
+        </div>
+
+        <footer>
+            <p>©2026 | Christopher | All Rights Reserved</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
